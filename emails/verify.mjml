@@ -1,0 +1,13 @@
+<mjml>
+  <mj-body>
+    <mj-section>
+      <mj-column>
+        <mj-text font-size="20px">Bonjour {{name}},</mj-text>
+        <mj-text>Merci de vous être inscrit sur Puissance 4. Cliquez sur le bouton ci-dessous pour vérifier votre adresse email.</mj-text>
+        <mj-button href="{{link}}">Vérifier l'email</mj-button>
+        <mj-text>Si vous n'avez pas demandé cet email, ignorez-le.</mj-text>
+      </mj-column>
+    </mj-section>
+  </mj-body>
+</mjml>
+
