@@ -112,7 +112,7 @@ export async function updateUser(userId: string, updates: UserUpdate): Promise<U
   values.push(userId);
 
   await (pool as any).query(
-    `UPDATE users SET ${fields.join(', ')} WHERE id = ?`,
+    `UPDATE user SET ${fields.join(', ')} WHERE id = ?`,
     values
   );
 

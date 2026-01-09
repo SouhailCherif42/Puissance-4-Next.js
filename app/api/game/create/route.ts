@@ -33,3 +33,9 @@ export async function POST(req: Request) {
   }
 }
 
+export default async function handler(req, res) {
+  if (req.method === 'POST') {
+    return await POST(req, res);
+  }
+  res.status(405).send('Method Not Allowed');
+}

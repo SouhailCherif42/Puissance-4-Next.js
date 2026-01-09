@@ -36,11 +36,19 @@ export default function LoginForm() {
         return;
       }
 
+      // Stocker le token si ton app l'utilise en localStorage
+      if (data.token) {
+        localStorage.setItem('token', data.token);
+      }
+
       setSuccess(true);
-      // Redirection après 1 seconde
+
+      // Redirection après 1 seconde vers le DASHBOARD (Lobby)
       setTimeout(() => {
-        router.push('/');
+        router.push('/dashboard');
+        router.refresh(); // Important pour mettre à jour les composants serveurs avec le nouveau cookie
       }, 1000);
+
     } catch (err) {
       setError('Erreur réseau. Veuillez réessayer.');
       console.error(err);
